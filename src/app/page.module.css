@@ -1,0 +1,120 @@
+.text{
+    margin: 2%;
+}
+.outerdiv{
+    background: url('../assets/cloudy1.jpg');
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    height: 100vh;
+}
+.searchBar{
+    display: flex;
+    background-color: rgb(189, 221, 231);
+    align-items: center;
+    border-radius: 50px;
+}
+.searchInput{
+    background-color: transparent;
+    border: none;
+    width: 50vh;
+    padding: 10px;
+    outline: none;
+    font-size: medium;
+    color: navy;
+    margin-left: 5%;
+}
+.btn{
+    width: 50px;
+    height: 50px;
+    background-color: transparent;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    margin-top: 1%;
+}
+.row{
+    width: 100vh;
+    height: 150px;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+}
+.section1{
+    background-color: rgba(214, 229, 226, 0.486);
+    width: 40%;
+    text-align: center;
+    border-radius: 10px;
+}
+.section11{
+    background-color: rgba(33, 107, 138, 0.489);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+.section12{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    margin: 20px;
+}
+.weatherfilter{
+    font-size: 40px;
+}
+.name{
+    font-size: 30px;
+    color: rgb(73, 47, 13);
+
+}
+.temp{
+    font-size: 40px;
+}
+
+.timeDiv{
+    background-color: rgba(214, 229, 226, 0.486);
+    width: 40%;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+.Time{
+    color: rgb(73, 47, 13);
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.row2{
+    width: 60%;
+    background-color: rgba(255, 255, 255, 0.489);
+    position: absolute;
+    bottom: 5%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+}
+.section2{
+    display: flex;
+    justify-content:space-between;
+    margin: 20px;
+}
+.section21{
+    background-color: rgba(78, 89, 110, 0.3);
+    padding: 10px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: bold;
+}
+.section22{
+    background-color: rgba(78, 89, 110, 0.3);
+    padding: 10px;
+    border-radius: 50px;
+    font-size: 15px;
+    font-weight: bold;
+}
